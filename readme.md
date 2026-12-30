@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sinan KP 👋</h1>
+![Sinan KP](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Sinan%20KP&fontSize=44&fontColor=ffffff&fontAlignY=37)
 
 <p align="center">Frontend developer &amp; learner · Building web interfaces with React and JavaScript.</p>
 
