@@ -1,6 +1,6 @@
-# Hi, I'm Sinan KP
+<h1 align="center">Hi, I'm Sinan KP 👋</h1>
 
-**Web development learner** building web interfaces with React and JavaScript.
+<p align="center">Frontend developer &amp; learner · Building web interfaces with React and JavaScript.</p>
 
 ## Toolbox
 
