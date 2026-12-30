@@ -2,9 +2,9 @@
 
 <p align="center">Frontend developer &amp; learner · Building web interfaces with React and JavaScript.</p>
 
-## Toolbox
+## Languages & Tools
 
-`JavaScript` · `React` · `Redux Toolkit` · `Tailwind CSS` · `HTML` · `CSS`
+![HTML, CSS, JavaScript, React, Redux Toolkit and Tailwind CSS](https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind)
 
 ## Selected work
 
@@ -13,6 +13,6 @@
 - **[Netflix Clone](https://github.com/sina44n/Netflix-clone)** — A Netflix-inspired interface built with React and Tailwind CSS.
 - **[Portfolio](https://github.com/sina44n/Porfolio1)** — My personal portfolio and project showcase.
 
-## Connect
+## Connect with me
 
-[Portfolio](https://portfolio1-psi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sina44n/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-9B1C31?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio1-psi.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sina44n/)
